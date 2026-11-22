@@ -1,4 +1,8 @@
 # Embedded Radius Server in [Keycloak](https://www.keycloak.org/) SSO
+
+> [!WARNING]
+> Unmaintained. No security updates are provided. Not recommended for production use.
+
 [![CircleCI](https://circleci.com/gh/vzakharchenko/keycloak-radius-plugin/tree/master.svg?style=svg)](https://circleci.com/gh/vzakharchenko/keycloak-radius-plugin/tree/master)
 ![Java CI with Maven](https://github.com/vzakharchenko/keycloak-radius-plugin/workflows/Java%20CI%20with%20Maven/badge.svg)
 ![Node.js Examples](https://github.com/vzakharchenko/keycloak-radius-plugin/workflows/Node.js%20Examples/badge.svg)
